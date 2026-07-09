@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.94) translateY(12px); }
+  to   { opacity: 1; transform: scale(1)    translateY(0); }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Estilos personalizados */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* ── SweetAlert2 — identidad Florecilla Silvestre ── */
+.swal-popup {
+  border-radius: 1.25rem !important;
+  padding: 2rem 1.75rem 1.75rem !important;
+  font-family: inherit !important;
+  box-shadow:
+    0 6px 0 rgba(184,120,30,0.12),
+    0 20px 60px -10px rgba(184,120,30,0.25),
+    0 40px 80px -20px rgba(0,0,0,0.15) !important;
+  border: 1px solid rgba(184,120,30,0.12) !important;
+}
+
+.swal-title {
+  font-size: 1.125rem !important;
+  font-weight: 800 !important;
+  color: #1f2937 !important;
+  margin-bottom: 0.25rem !important;
+}
+
+.swal-html {
+  margin-top: 0.25rem !important;
+}
+
+.swal-btn-confirm {
+  border-radius: 0.875rem !important;
+  font-weight: 700 !important;
+  font-size: 0.875rem !important;
+  padding: 0.625rem 1.5rem !important;
+  background: linear-gradient(135deg, #C48A22, #A06010) !important;
+  box-shadow: 0 4px 0 #7A4C10, 0 8px 16px rgba(184,120,30,0.30) !important;
+  transition: transform 0.1s, box-shadow 0.1s !important;
+}
+.swal-btn-confirm:hover {
+  background: linear-gradient(135deg, #D4A030, #B8781E) !important;
+  box-shadow: 0 4px 0 #7A4C10, 0 10px 20px rgba(184,120,30,0.35) !important;
+}
+.swal-btn-confirm:active {
+  transform: translateY(3px) !important;
+  box-shadow: 0 1px 0 #7A4C10 !important;
+}
+
+.swal-btn-cancel {
+  border-radius: 0.875rem !important;
+  font-weight: 700 !important;
+  font-size: 0.875rem !important;
+  padding: 0.625rem 1.5rem !important;
+  background: linear-gradient(135deg, #f3f4f6, #e5e7eb) !important;
+  color: #4b5563 !important;
+  box-shadow: 0 4px 0 #b0b4bb, 0 8px 16px rgba(0,0,0,0.07) !important;
+  transition: transform 0.1s, box-shadow 0.1s !important;
+}
+.swal-btn-cancel:hover {
+  background: linear-gradient(135deg, #e5e7eb, #d1d5db) !important;
+}
+.swal-btn-cancel:active {
+  transform: translateY(3px) !important;
+  box-shadow: 0 1px 0 #b0b4bb !important;
+}
+
+/* Toast */
+.swal-toast {
+  border-radius: 1rem !important;
+  font-family: inherit !important;
+  font-weight: 600 !important;
+  font-size: 0.875rem !important;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12), 0 2px 8px rgba(0,0,0,0.08) !important;
+  border: 1px solid rgba(0,0,0,0.06) !important;
+  padding: 0.75rem 1rem !important;
+}
+
+.swal2-timer-progress-bar {
+  background: linear-gradient(90deg, #C48A22, #5A7548) !important;
+}

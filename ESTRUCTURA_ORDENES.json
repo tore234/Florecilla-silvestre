@@ -1,0 +1,111 @@
+{
+  "ordenes": {
+    "ORD-20260428-001": {
+      "id": "ORD-20260428-001",
+      "estado": "pendiente",
+      "fechaCreacion": "2026-04-28T10:30:00Z",
+      "fechaEntrega": null,
+      "fechaVencimiento": "2026-05-05T23:59:59Z",
+      
+      "cliente": {
+        "nombre": "Juan Pérez",
+        "email": "juan@example.com",
+        "telefono": "+54 9 11 1234-5678",
+        "documento": {
+          "tipo": "DNI",
+          "numero": "12345678"
+        }
+      },
+      
+      "carrito": {
+        "items": [
+          {
+            "productoId": "PROD-001",
+            "nombre": "Helado de Vainilla",
+            "categoria": "Helados",
+            "precioUnitario": 450,
+            "cantidad": 2,
+            "subtotal": 900,
+            "rutaImagen": "/images/helado-vainilla.jpg"
+          },
+          {
+            "productoId": "PROD-003",
+            "nombre": "Postre de Chocolate",
+            "categoria": "Postres",
+            "precioUnitario": 350,
+            "cantidad": 1,
+            "subtotal": 350,
+            "rutaImagen": "/images/postre-chocolate.jpg"
+          }
+        ],
+        "totalItems": 3,
+        "subtotal": 1250,
+        "impuesto": 187.50,
+        "descuento": 0,
+        "total": 1437.50
+      },
+      
+      "envio": {
+        "tipo": "domicilio",
+        "direccion": {
+          "calle": "Av. Corrientes",
+          "numero": 1234,
+          "piso": "5",
+          "apartamento": "B",
+          "ciudad": "Buenos Aires",
+          "provincia": "Buenos Aires",
+          "codigoPostal": "1043",
+          "pais": "Argentina"
+        },
+        "instrucciones": "Timbre apartado izquierdo",
+        "costo": 150,
+        "fechaEstimada": "2026-04-30T18:00:00Z",
+        "estado": "preparado",
+        "numeroTracking": "TRACK-20260428-001"
+      },
+      
+      "pago": {
+        "metodo": "tarjeta_credito",
+        "estado": "completado",
+        "monto": 1437.50,
+        "fechaPago": "2026-04-28T10:35:00Z",
+        "transaccionId": "TXN-1234567890",
+        "detalles": {
+          "tipo": "visa",
+          "ultimos4Digitos": "4242",
+          "titular": "J. PEREZ",
+          "cuotas": 1
+        },
+        "reembolsos": []
+      },
+      
+      "historialEstados": [
+        {
+          "estado": "pendiente",
+          "fecha": "2026-04-28T10:30:00Z",
+          "nota": "Orden creada"
+        },
+        {
+          "estado": "confirmada",
+          "fecha": "2026-04-28T10:35:00Z",
+          "nota": "Pago completado"
+        },
+        {
+          "estado": "preparado",
+          "fecha": "2026-04-28T14:00:00Z",
+          "nota": "Orden preparada en almacén"
+        }
+      ],
+      
+      "notificaciones": {
+        "sms": true,
+        "email": true,
+        "whatsapp": false
+      },
+      
+      "notas": "Cliente solicita que sea entregado después de las 17:00",
+      "createdAt": "2026-04-28T10:30:00Z",
+      "updatedAt": "2026-04-28T14:00:00Z"
+    }
+  }
+}
